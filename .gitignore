@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments and local settings
+.venv/
+venv/
+env/
+.env
+
+# Microscope capture output (never commit photos)
+snapshots/
+sd_imports/
+*.jpg
+*.jpeg
+*.JPG
+*.png
